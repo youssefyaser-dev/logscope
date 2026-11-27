@@ -1,0 +1,1 @@
+{ "name": "logscope", "version": "1.0.0", "description": "Log explorer: parses JSON, logfmt and nginx lines, a small query language, level histogram and field facets.", "type": "module", "scripts": { "test": "node --test", "start": "python3 -m http.server 8791" }, "license": "MIT" }

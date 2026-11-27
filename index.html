@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LogScope</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="brand"><svg width="26" height="26" viewBox="0 0 26 26"><circle cx="11" cy="11" r="8" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M17 17l6 6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M7 12h3l1.5-3 2 6 1.5-3h1" fill="none" stroke="var(--a)" stroke-width="1.6"/></svg>LogScope</div>
+<div class="r"><button id="load" class="ghost">Load sample</button><button id="theme" aria-label="Toggle theme">◐</button></div></header>
+<div class="qbar"><input id="q" spellcheck="false" placeholder='status:>=500 -path:/static* "gateway" level:>=warn'><span id="count"></span></div><p id="err" class="err"></p>
+<main>
+<aside><div class="card"><h2>Levels</h2><div id="lv"></div></div><div id="facets"></div></aside>
+<section><div class="card"><h2>Events over time <small id="range"></small></h2><div id="hist" class="hist"></div></div>
+<div class="card list"><div id="rows"></div></div></section>
+</main><script type="module" src="app.js"></script></body></html>
